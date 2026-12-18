@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: 372083591892.dkr.ecr.us-west-2.amazonaws.com/lesson-db-module-ecr
-  tag: v1
+  tag: v1.0.1-cec0d59
   pullPolicy: IfNotPresent
 
 service:
