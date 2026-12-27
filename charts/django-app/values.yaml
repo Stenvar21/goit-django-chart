@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: 372083591892.dkr.ecr.us-west-2.amazonaws.com/final-project-ecr
-  tag: v1
+  tag: v1.0.2-f51d720
   pullPolicy: IfNotPresent
 
 service:
